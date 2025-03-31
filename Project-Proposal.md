@@ -1,5 +1,5 @@
 ## Outline
-### The project involves designing and developing an interactive online escape room framework for the Imagine Quest Learning platform. This framework will provide teachers with a modular, customizable tool for creating engaging math-based escape room experiences that align with broader educational objectives.
+The project involves designing and developing an interactive online escape room framework for the Imagine Quest Learning platform. This framework will provide teachers with a modular, customizable tool for creating engaging math-based escape room experiences that align with broader educational objectives.
 
 ***
 
