@@ -4,17 +4,17 @@ Our capstone project aimed to address a real-world problem through careful plann
 
 ## Team Contributions
 
-### Layan Omar
-Led the documentation efforts and managed the structure and content of the project wiki. Layan also contributed to UI/UX design discussions and helped facilitate team, client and TA meetings. Her organizational work kept the team on track, especially during milestone reviews and presentation prep.
+### Ibrahim Daoud – Team Lead / Project Manager
+Managed project timelines, delegated tasks, and tracked overall progress. Ibrahim also helped define the system architecture and ensured the team stayed aligned with project goals. He facilitated team communication, organized documentation, and kept the team on schedule for deliverables.
 
-### Youssef Mroue
-Took charge of all front-end development and coding tasks. Youssef implemented the user interface using Unity and Blender, structured the components, and handled all functionality currently in place. He also resolved multiple technical issues during development, including layout bugs, component communication, and overall design responsiveness.
+### Youssef Mroue – Lead Developer
+Focused on the technical development of the Unity escape room framework. Youssef implemented core functionalities, built interactive components, and ensured modularity and scalability in the codebase. He also addressed several technical bugs, handled 3D model integration, and led the implementation of key gameplay elements.
 
-### Maisam Al-Nuaimi
-Focused on system design, feature planning, and organizing team discussions. Maisam helped shape the overall project vision and played a key role in preparing documentation, coordinating responsibilities, and ensuring we stayed aligned with our goals. She also contributed to reviewing and validating the technical implementation from a user perspective.
+### Maisam Al-Nuaimi – UI/UX Designer
+Designed the game’s user interface and helped shape a smooth, intuitive user experience. Maisam focused on visual layout, menu flow, and scene transitions, ensuring a cohesive and accessible design. She also provided feedback on gameplay mechanics from a user-centered perspective and participated in planning feature enhancements.
 
-### Ibrahim Daoud
-Assisted with early-stage planning and helped define project requirements. Ibrahim also managed meeting logistics and helped document decisions and action items. His support in organizing our workflow and keeping track of team progress was key in maintaining team momentum.
+### Layan Omar – Designer / Developer
+Worked on class diagrams, object-oriented structure, and the internal linking of UML components within Unity. Layan helped design and map class relationships to ensure consistent logic across game elements. In addition, she maintained documentation on the wiki, compiled meeting notes, and contributed to task organization and feature tracking.
 
 ## Resolved Issues
 
