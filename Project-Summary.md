@@ -1,6 +1,6 @@
 # Team Member Contributions / Time spent
 
-Our capstone project aimed to address a real-world problem through careful planning, collaboration, and iterative development. Although we are still in the early stages and have not yet implemented the back-end, the team has made significant progress on design, planning, and front-end development. Each team member contributed to different aspects of the project, ensuring balanced responsibilities and steady progress.
+Our capstone project aimed to address a real-world problem through careful planning, collaboration, and iterative development. Although we are still in the early stages and have not yet implemented the back-end, the team has made significant progress on design, planning, and front-end development. Each team member contributed to different aspects of the project, ensuring balanced responsibilities and steady progress. On average, we dedicated a total of 15 hours per week to the project, allowing us to maintain consistent momentum and stay aligned with our goals.
 
 ## Team Contributions
 
