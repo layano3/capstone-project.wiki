@@ -52,7 +52,7 @@ Our team convened once a week for 1-2 hours to discuss the progress of the proje
     - The client expressed satisfaction with the overall direction and was enthusiastic about the progress, as well as the potential for future scalability.
 
 ---
-#### **Fifth Meeting — September 2025 (1 hour)**
+#### **Fifth Meeting — September 12, 2025 (1 hour)**
 
 - **Discussion Topics:**
   - The client showcased the **Unity-related work** she had been developing over the summer.
