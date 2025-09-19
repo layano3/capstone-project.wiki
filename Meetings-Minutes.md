@@ -55,22 +55,14 @@ Our team convened once a week for 1-2 hours to discuss the progress of the proje
 #### **Fifth Meeting — September 2025 (1 hour)**
 
 - **Discussion Topics:**
-
-> - The client showcased the **Unity-related work** she had been developing over the summer.
-
-> - The team presented updates made since last semester on the project.
-
-> - A selection of themed concepts for the escape rooms was shown for the client to choose from.
-
-> - Discussed using **Airtable** to manage and organize the project’s data effectively.
-
+  - The client showcased the **Unity-related work** she had been developing over the summer.
+  - The team presented updates made since last semester on the project.
+  - A selection of themed concepts for the escape rooms was shown for the client to choose from.
+  - Discussed using **Airtable** to manage and organize the project’s data effectively.
 - **Client Feedback:**
-
-> - The client provided feedback on **current progress** and shared guidance on **moving forward to the next phase** of development.
-
-> - She is in the process of giving us the required data which would then be inserted into our Airtable workspace to support further development.
-
-> - Once the data is in place and the airtable component is complete, the team will proceed with building escape room content based on the selected themes.
+  - The client provided feedback on **current progress** and shared guidance on **moving forward to the next phase** of development.
+  - She is in the process of giving us the required data which would then be inserted into our Airtable workspace to support further development.
+  - Once the data is in place and the airtable component is complete, the team will proceed with building escape room content based on the selected themes.
 
 ---
 
