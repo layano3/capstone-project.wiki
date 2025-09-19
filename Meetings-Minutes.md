@@ -52,6 +52,27 @@ Our team convened once a week for 1-2 hours to discuss the progress of the proje
     - The client expressed satisfaction with the overall direction and was enthusiastic about the progress, as well as the potential for future scalability.
 
 ---
+#### **Fifth Meeting — September 2025 (1 hour)**
+
+- **Discussion Topics:**
+
+> - The client showcased the **Unity-related work** she had been developing over the summer.
+
+> - The team presented updates made since last semester on the project.
+
+> - A selection of themed concepts for the escape rooms was shown for the client to choose from.
+
+> - Discussed using **Airtable** to manage and organize the project’s data effectively.
+
+- **Client Feedback:**
+
+> - The client provided feedback on **current progress** and shared guidance on **moving forward to the next phase** of development.
+
+> - She is in the process of giving us the required data which would then be inserted into our Airtable workspace to support further development.
+
+> - Once the data is in place and the airtable component is complete, the team will proceed with building escape room content based on the selected themes.
+
+---
 
 ### **TA Meetings**
 We met with our **TA** a couple times throughout the semester, either via calls or chat, and reached out for guidance whenever necessary via email. These meetings served as a great opportunity to clarify any technical or project-related questions. The TA provided insightful feedback and suggestions, which helped guide our development process. We also sought input on how to handle specific technical challenges and ensure that the project was progressing according to the course requirements. Overall, the meetings were productive, and the TA’s input proved invaluable in keeping the project on track.
