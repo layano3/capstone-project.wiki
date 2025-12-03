@@ -4,17 +4,37 @@ Our capstone project aimed to address a real-world problem through careful plann
 
 ## Team Contributions
 
-### Ibrahim Daoud – Team Lead / Project Manager
-Managed project timelines, delegated tasks, and tracked overall progress. Ibrahim also helped define the system architecture and ensured the team stayed aligned with project goals. He facilitated team communication, organized documentation, and kept the team on schedule for deliverables.
+### **Ibrahim Daoud – Team Lead / Project Manager**
+- Oversaw project timelines, deliverables, and meeting schedules.  
+- Managed communication with the client and ensured alignment with project requirements.  
+- Helped define architecture for gameplay flow, data management, and scene transitions.  
+- Coordinated team responsibilities and maintained planning documents.  
 
-### Youssef Mroue – Lead Developer
-Focused on the technical development of the Unity escape room framework. Youssef implemented core functionalities, built interactive components, and ensured modularity and scalability in the codebase. He also addressed several technical bugs, handled 3D model integration, and led the implementation of key gameplay elements.
+---
 
-### Maisam Al-Nuaimi – UI/UX Designer
-Designed the game’s user interface and helped shape a smooth, intuitive user experience. Maisam focused on visual layout, menu flow, and scene transitions, ensuring a cohesive and accessible design. She also provided feedback on gameplay mechanics from a user-centered perspective and participated in planning feature enhancements.
+### **Youssef Mroue – Lead Developer**
+- Led the development of the **math-based escape room**, including object interactions, question triggering, and puzzle logic.  
+- Implemented core Unity systems such as interaction scripts, lock/unlock mechanics, animations, and room logic.  
+- Integrated multiple 3D environment assets and resolved Unity-specific technical issues.  
+- Improved scene performance, lighting, and modularity for future quests.  
 
-### Layan Omar – Designer / Developer
-Worked on class diagrams, object-oriented structure, and the internal linking of UML components within Unity. Layan helped design and map class relationships to ensure consistent logic across game elements. In addition, she maintained documentation on the wiki, compiled meeting notes, and contributed to task organization and feature tracking.
+---
+
+### **Maisam Al-Nuaimi – UI/UX Designer**
+- Designed updated UI layouts for the **profile page**, **teacher dashboard**, and in-game question prompts.  
+- Created the visual style for the “ship log” aesthetic used across stats, achievements, and captain log sections.  
+- Worked on consistent typography, spacing, color themes, and iconography across scenes.  
+- Provided usability feedback on escape room interactions and overall player experience.  
+
+---
+
+### **Layan Omar – Developer / Designer**
+- Built and refined **Scene 1** (pirate ship deck) and began **Scene 2** visual design using Blender assets.  
+- Integrated **Supabase authentication**, student profiles, XP retrieval, XP bar updates, and achievements placeholders.  
+- Designed and implemented major UI pages: profile page, achievements tab, stats section, and teacher dashboard structure.  
+- Fixed significant UI issues including overlapping panels, scaling/anchoring bugs, layout overflow, and mobile display inconsistencies.
+
+---
 
 ## Resolved Issues
 
