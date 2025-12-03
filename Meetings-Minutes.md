@@ -1,7 +1,7 @@
 ## Meeting Minutes
 
 ### **Team Meetings**
-Our team convened once a week for 1-2 hours to discuss the progress of the project, resolve any issues, and delegate tasks. Additionally, we maintained continuous communication through emails and messaging to address blockers and ensure that the project stayed on track. These meetings allowed us to stay aligned with the project goals and efficiently move forward.
+Our team convened consistently to discuss the progress of the project, resolve any issues, and delegate tasks. Additionally, we maintained continuous communication through emails and messaging to address blockers and ensure that the project stayed on track. These meetings allowed us to stay aligned with the project goals and efficiently move forward.
 
 ---
 
@@ -64,6 +64,72 @@ Our team convened once a week for 1-2 hours to discuss the progress of the proje
   - She is in the process of giving us the required data which would then be inserted into our Airtable workspace to support further development.
   - Once the data is in place and the airtable component is complete, the team will proceed with building escape room content based on the selected themes.
 
+---
+#### **Sixth Meeting — September 26, 2025 (1 hour)**
+
+- **Discussion Topics:**
+  - Demonstrated updates to the profile page, including dynamic XP display and improved panel layout.
+  - Presented the first iteration of the teacher-facing dashboard UI.
+  - Showed updated escape room object interaction triggers for math-question popups.
+  - Reviewed progress on Supabase integration, confirming authentication and data retrieval.
+- **Client Feedback:**
+  - Approved the profile page direction and requested continued polish for clarity.
+  - Suggested adding visual cues (glows, highlights) to interactive objects in the escape room.
+  - Encouraged refining the teacher dashboard spacing and navigation structure.
+---
+
+#### **Seventh Meeting — October 10, 2025 (1 hour)**
+
+- **Discussion Topics:**
+  - Presented full object-interaction flow inside the escape room, now triggering math questions when interacting with specific assets.
+  - Demoed the updated math question system, including input validation, correct/incorrect feedback, and XP reward triggering.
+  - Showed the refined teacher dashboard UI, including the structure for class lists, student profiles, and XP analytics placeholders.
+- **Client Feedback:**
+  - The client was pleased with the escape room interactions and the seamless integration of math questions into gameplay.
+  - Suggested that questions be designed to encourage reasoning rather than memorization.
+  - Requested visual cues for solved sections (e.g., locked/unlocked icons, treasure chest animations).
+  - Encouraged alignment between teacher dashboard UI and planned curriculum tools.
+---
+
+#### **Eighth Meeting — October 24, 2025 (1 hour)**
+
+- **Discussion Topics:**
+  - Showed the fully connected math escape room:
+    - Interactable objects
+    - Question prompts
+    - XP rewards
+    - Updated room decorations and props
+  - Demonstrated the completed student Profile Page, fully tied to Supabase data (XP, Level, Achievements placeholder).
+  - Reviewed the first integrated version of Supabase database tables for students, XP logs, questions, and achievements.
+- **Client Feedback:**
+  - Strongly approved the visual design and functionality of the escape room, highlighting that “students will find this very immersive.”
+  - Requested a small tutorial popup for the first-time user experience.
+  - Approved the database structure and encouraged expanding metadata for future themes (difficulty, topic tags, etc.).
+---
+
+#### **Ninth Meeting — November 7, 2025 (1 hour)**
+
+- **Discussion Topics:**
+  - Showed refinements to the escape room: improved lighting, highlighted interactables, and updated animations.
+  - Presented enhanced **math question UI** readability and flow.
+  - Demonstrated updates to the **teacher dashboard UI**, including class list structure and student activity placeholders.
+  - Reviewed new backend additions: achievements, XP logs, and class data tables.
+- **Client Feedback:**
+  - Requested a **hint system** to support students who struggle with puzzles.
+  - Suggested minor UI spacing and readability improvements for the dashboard.
+  - Emphasized preparing a polished, stable demo for the end-of-semester presentation.
+
+---
+#### **Tenth Meeting — November 21, 2025 (1 hour)**
+
+- **Discussion Topics:**
+  - Demonstrated the **nearly complete escape room**, now functionally stable with math questions, XP rewards, and object animations.
+  - Presented the updated **Profile Page**, including achievements tab structure and XP bar animations.
+  - Showed progress on the **teacher dashboard UI**, including navigation and placeholders for question sets.
+- **Client Feedback:**
+  - Approved the escape room as **functionally complete** for the semester.
+  - Requested small polish updates: smoother transitions, lighting adjustments, and minor UI fixes.
+  - Encouraged focusing on integration, documentation, and stability before the final demo.
 ---
 
 ### **TA Meetings**
