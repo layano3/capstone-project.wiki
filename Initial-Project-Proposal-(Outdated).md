@@ -2,9 +2,9 @@
 ### The project involves designing and developing an interactive online escape room framework for the Imagine Quest Learning platform. This framework will provide teachers with a modular, customizable tool for creating engaging math-based escape room experiences that align with broader educational objectives.
 ***
 ## Team Members and Their Roles
-* Ibrahim Daoud – Team Lead/Project Manager: Oversees project progress, timelines, and coordination among team members.
+* Maisam Al-Nauimi – Team Lead/Project Manager: Oversees project progress, timelines, and coordination among team members.
 * Youssef Mroue – Lead Developer: Develops the skeleton framework, ensuring modularity and scalability.
-* Maisam Al-Nauimi – UI/UX Designer: Designs an intuitive and user-friendly interface for teachers and students.
+* Ibrahim Daoud – UI/UX Designer: Designs an intuitive and user-friendly interface for teachers and students.
 * Layan Omar – Backend Developer: Implements the framework's database connections and scalable components.
 * Maisam Al-Nuaimi & Layan Omar – Quality Assurance Specialists: Test the framework to ensure functionality, usability, and reliability.
 
